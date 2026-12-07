@@ -7,7 +7,7 @@ toolchain go1.27.3
 require (
 	github.com/authplane/go-sdk/core v0.0.0
 	github.com/go-jose/go-jose/v4 v4.1.9
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
